@@ -2,7 +2,7 @@
 
 Developer building websites, tools and Minecraft server software. I like clean, simple things that just work, and turning ideas into real products.
 
-**Portfolio:** [dc-portfolio.vercel.app](https://dc-portfolio.vercel.app)
+**Portfolio:** [dc-portfolio.vercel.app](https://dctrick.vercel.app)
 
 ## Experience
 
